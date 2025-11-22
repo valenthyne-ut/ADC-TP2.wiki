@@ -12,7 +12,7 @@ A base de dados tem uma estrutura suficiente para armazenar informação sobre u
 - Os *schemas*;
 - Os *models*;
 
-Os schemas são uma representação das tabelas da base de dados e as suas operações CRUD, enquanto os models são as representações dos dados contidos nessas tabelas.
+Os *schemas* são uma representação das tabelas da base de dados e as suas operações CRUD, enquanto os *models* são as representações dos dados contidos nessas tabelas.
 
 ---
 
