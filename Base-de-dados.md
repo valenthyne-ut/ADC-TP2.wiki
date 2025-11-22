@@ -4,7 +4,7 @@ A base de dados tem uma estrutura suficiente para armazenar informação sobre u
 
 - os **utilizadores do sistema** *(ex.: nome, diferentes informações de contacto)*; 
 - os **tipos de serviço** que a empresa efetua; 
-- as **marcações** dos mesmos com os **clientes** e o *técnico* responsável respetivo;
+- as **marcações** dos mesmos com os **clientes** e o **técnico** responsável respetivo;
 - (por entre outros).
 
 É implementada e utilizada através de duas classes principais:
