@@ -16,6 +16,6 @@ Os *schemas* são uma representação das tabelas da base de dados e as suas ope
 
 ---
 
-### Diagrama da base de dados:
+### Diagrama da base de dados
 
 ![database_diagram](https://github.com/user-attachments/assets/000299ec-9ecf-43ec-bc86-548a633a0ba3)
