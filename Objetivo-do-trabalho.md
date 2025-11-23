@@ -14,17 +14,6 @@ O objetivo deste trabalho é desenvolver um sistema de gestão de serviços para
 
 * Controlo de disponibilidade de técnicos.
 
-## **Requisitos**
-
-* Para utilizar o sistema, é necessário:
-
-* Navegador web moderno (Chrome, Firefox, Edge).
-
-* Acesso à internet.
-
-* Sistema operativo: Windows, Linux ou macOS.
-
-* Dependências do projeto instaladas (se aplicável, ex: Node.js, Python, etc.).
 
 ## **Como Usar**
 
